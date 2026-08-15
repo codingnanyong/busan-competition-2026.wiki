@@ -1,6 +1,6 @@
 # 부산 다중결핍지수(IMD) 분석 프로젝트
 
-[English](README.en.md) | **한국어**
+[English](https://github.com/codingnanyong/busan-competition-2026/wiki/EN-Home) | **한국어**
 
 영국의 Index of Multiple Deprivation(IMD) 방법론을 부산 행정동 단위로 재구성하여 생활 취약지역과 영역별 원인을 분석하고, 지역 맞춤형 정책 우선순위를 제안하는 프로젝트입니다.
 
@@ -13,7 +13,7 @@
 - `main` 병합 시 `VERSION`을 기준으로 Git 태그와 GitHub Release를 발행합니다.
 - 분석 근거, 의사결정, 데이터 사전과 릴리스 변경사항은 국문·영문 문서에 함께 반영합니다.
 
-자세한 일정은 [프로젝트 계획](docs/PROJECT_PLAN.md), 실행 항목은 [Linear 이슈 맵](docs/ISSUES.md), 개발 방식은 [Git 워크플로](docs/GIT_WORKFLOW.md), 릴리스 방식은 [릴리스 정책](docs/RELEASE_POLICY.md)을 참고하세요.
+자세한 일정은 [프로젝트 계획](https://github.com/codingnanyong/busan-competition-2026/wiki/KO-Project-Plan), 실행 항목은 [Linear 이슈 맵](https://github.com/codingnanyong/busan-competition-2026/wiki/KO-Linear-Issues), 개발 방식은 [Git 워크플로](https://github.com/codingnanyong/busan-competition-2026/wiki/KO-Git-Workflow), 릴리스 방식은 [릴리스 정책](https://github.com/codingnanyong/busan-competition-2026/wiki/KO-Release-Policy)을 참고하세요.
 
 ## 목표 산출물
 
