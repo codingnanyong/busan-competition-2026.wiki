@@ -27,7 +27,7 @@
 
 ### M1 — 요구사항 및 데이터 설계
 
-- [공모전 공고·제출 서식·제출 요구사항 확정](https://github.com/codingnanyong/busan-competition-2026/blob/13817f2b6436988626f0e9879fc0ecc00ff8bed3/docs/COMPETITION_REQUIREMENTS.md)
+- [공모전 공고·제출 서식·제출 요구사항 확정](https://github.com/codingnanyong/busan-competition-2026/blob/6dd3865b67646d4d851b48df1ea517713725fb98/docs/COMPETITION_REQUIREMENTS.md)
 - 부산형 IMD 영역·지표·가중치 초안 작성
 - 영역별 행정동 데이터 가용성 조사와 대체 규칙 수립
 - 데이터 카탈로그, 가용성 매트릭스, 기관 데이터 요청 로드맵 작성

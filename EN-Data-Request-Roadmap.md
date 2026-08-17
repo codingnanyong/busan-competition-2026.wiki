@@ -47,7 +47,7 @@ Fixed: the geography is the 206-dong SGIS 2025 version, the primary analysis yea
 
 ## Acceptance
 
-Assign every received source a new stable ID in [DATASET_AUDIT.csv](https://github.com/codingnanyong/busan-competition-2026/blob/13817f2b6436988626f0e9879fc0ecc00ff8bed3/docs/data/DATASET_AUDIT.csv), then record SHA-256, period, geography, mapping rate, missingness, and licence. Institutional origin does not bypass the A/B inclusion gate.
+Assign every received source a new stable ID in [DATASET_AUDIT.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6dd3865b67646d4d851b48df1ea517713725fb98/docs/data/DATASET_AUDIT.csv), then record SHA-256, period, geography, mapping rate, missingness, and licence. Institutional origin does not bypass the A/B inclusion gate.
 
 ## Sequence
 
