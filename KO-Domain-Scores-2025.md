@@ -21,9 +21,9 @@ docker compose run --rm jupyter python scripts/rebuild_processed.py
 docker compose run --rm jupyter python -m busan_imd.domain_scores
 ```
 
-실행 계약은 [DOMAIN_SCORE_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6dd3865b67646d4d851b48df1ea517713725fb98/docs/data/DOMAIN_SCORE_SPEC_2025.csv), 입력·출력
+실행 계약은 [DOMAIN_SCORE_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/b60c0e93e3bb029691792c44916938acd7be4893/docs/data/DOMAIN_SCORE_SPEC_2025.csv), 입력·출력
 체크섬과 요약값은
-[DOMAIN_SCORE_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/6dd3865b67646d4d851b48df1ea517713725fb98/docs/data/manifests/DOMAIN_SCORE_REPORT_2025.json)에 기록한다.
+[DOMAIN_SCORE_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/b60c0e93e3bb029691792c44916938acd7be4893/docs/data/manifests/DOMAIN_SCORE_REPORT_2025.json)에 기록한다.
 가공 CSV는 Git에서 제외되는 `data/processed/scores/2025/`에 생성한다.
 
 ## 정규화

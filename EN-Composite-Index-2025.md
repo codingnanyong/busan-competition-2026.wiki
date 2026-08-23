@@ -25,9 +25,9 @@ docker compose run --rm jupyter python -m busan_imd.composite_index
 ```
 
 The executable contract is
-[COMPOSITE_INDEX_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6dd3865b67646d4d851b48df1ea517713725fb98/docs/data/COMPOSITE_INDEX_SPEC_2025.csv). Input/output hashes and
+[COMPOSITE_INDEX_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/b60c0e93e3bb029691792c44916938acd7be4893/docs/data/COMPOSITE_INDEX_SPEC_2025.csv). Input/output hashes and
 summary checks are recorded in
-[COMPOSITE_INDEX_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/6dd3865b67646d4d851b48df1ea517713725fb98/docs/data/manifests/COMPOSITE_INDEX_REPORT_2025.json). The
+[COMPOSITE_INDEX_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/b60c0e93e3bb029691792c44916938acd7be4893/docs/data/manifests/COMPOSITE_INDEX_REPORT_2025.json). The
 result table is generated at the Git-ignored
 `data/processed/scores/2025/busan_admin_dong_imd_2025.csv`.
 
@@ -64,8 +64,9 @@ B_IMD_score = sum(w_d * domain_score_d)
 - Ordered ranks are split into ten deciles; `1` is the most deprived approximately 10%.
 - With 206 dongs, each decile contains 20 or 21 dongs.
 
-The 2025 run ranges from `20.956227` to `82.821838`, with a median of `51.048498`. COD-19
-separately interprets priority areas and domain contributions.
+The 2025 run ranges from `20.956227` to `82.821838`, with a median of `51.048498`. The
+[2025 priority-area contribution analysis](https://github.com/codingnanyong/busan-competition-2026/blob/b60c0e93e3bb029691792c44916938acd7be4893/docs/en/methodology/PRIORITY_AREAS_2025.md) interprets priority areas
+and their domain contributions.
 
 ## Limitations
 

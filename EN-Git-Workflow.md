@@ -73,7 +73,7 @@ Repository completion notifications are disabled by default. A repository admini
 - Secret `SLACK_WEBHOOK_URL`: an Incoming Webhook URL connected to the target Slack conversation
 - Variable `COMPLETION_NOTIFICATIONS_ENABLED`: set to `true` after both secrets are configured and tested
 
-Never store credentials in `.env`, pull-request bodies, issues, or logs. Follow the [integration operations guide](https://github.com/codingnanyong/busan-competition-2026/blob/6dd3865b67646d4d851b48df1ea517713725fb98/docs/en/INTEGRATIONS.md) for setup and verification.
+Never store credentials in `.env`, pull-request bodies, issues, or logs. Follow the [integration operations guide](https://github.com/codingnanyong/busan-competition-2026/blob/b60c0e93e3bb029691792c44916938acd7be4893/docs/en/INTEGRATIONS.md) for setup and verification.
 
 ## Recommended branch protection
 

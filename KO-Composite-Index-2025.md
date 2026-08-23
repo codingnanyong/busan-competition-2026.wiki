@@ -23,9 +23,9 @@ docker compose run --rm jupyter python scripts/rebuild_processed.py
 docker compose run --rm jupyter python -m busan_imd.composite_index
 ```
 
-실행 계약은 [COMPOSITE_INDEX_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6dd3865b67646d4d851b48df1ea517713725fb98/docs/data/COMPOSITE_INDEX_SPEC_2025.csv), 입력·출력
+실행 계약은 [COMPOSITE_INDEX_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/b60c0e93e3bb029691792c44916938acd7be4893/docs/data/COMPOSITE_INDEX_SPEC_2025.csv), 입력·출력
 체크섬과 요약값은
-[COMPOSITE_INDEX_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/6dd3865b67646d4d851b48df1ea517713725fb98/docs/data/manifests/COMPOSITE_INDEX_REPORT_2025.json)에
+[COMPOSITE_INDEX_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/b60c0e93e3bb029691792c44916938acd7be4893/docs/data/manifests/COMPOSITE_INDEX_REPORT_2025.json)에
 기록한다. 결과 테이블은 Git에서 제외되는
 `data/processed/scores/2025/busan_admin_dong_imd_2025.csv`에 생성한다.
 
@@ -63,7 +63,8 @@ B_IMD_score = sum(w_d * domain_score_d)
 - 206개 행정동 때문에 각 10분위에는 20개 또는 21개 동이 포함된다.
 
 2025 실행 결과 종합점수 범위는 `20.956227`~`82.821838`, 중앙값은 `51.048498`이다.
-상위지역의 원인과 영역별 기여도 해석은 COD-19에서 별도로 수행한다.
+상위지역의 원인과 영역별 기여도는
+[2025 상위 취약지역·기여도 분석](https://github.com/codingnanyong/busan-competition-2026/blob/b60c0e93e3bb029691792c44916938acd7be4893/docs/methodology/PRIORITY_AREAS_2025.md)에서 해석한다.
 
 ## 제한
 
