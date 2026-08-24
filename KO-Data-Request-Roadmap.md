@@ -39,8 +39,8 @@ COD-10 감사에서 공개자료만으로 직접지표를 만들 수 없거나 �
 | 소득 | 6개 구 부분자료와 16개 구·군 검증자료만 확보 | 2025 동일 정의의 206개 동 자료 요청이 최소모형에 필수 |
 | 고용·교육·건강·안전·주거·생활환경 | 대리지표 확보 또는 가공 중 | 최소모형에 사용하고 직접지표는 품질 향상 시 교체 |
 
-AED의 과거자료 판단 근거는 [부산 AED 과거자료 가용성 검토](https://github.com/codingnanyong/busan-competition-2026/blob/b60c0e93e3bb029691792c44916938acd7be4893/docs/data/AED_HISTORY_ASSESSMENT.md),
-복사해 제출할 수 있는 전체 문안은 [기관 데이터 요청 문안](https://github.com/codingnanyong/busan-competition-2026/blob/b60c0e93e3bb029691792c44916938acd7be4893/docs/data/DATA_REQUEST_TEMPLATES.md)에
+AED의 과거자료 판단 근거는 [부산 AED 과거자료 가용성 검토](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/AED_HISTORY_ASSESSMENT.md),
+복사해 제출할 수 있는 전체 문안은 [기관 데이터 요청 문안](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/DATA_REQUEST_TEMPLATES.md)에
 기록한다.
 
 ## 우선 요청 데이터
@@ -69,7 +69,7 @@ AED의 과거자료 판단 근거는 [부산 AED 과거자료 가용성 검토](
 
 ## 수용 판정
 
-자료를 받으면 [DATASET_AUDIT.csv](https://github.com/codingnanyong/busan-competition-2026/blob/b60c0e93e3bb029691792c44916938acd7be4893/docs/data/DATASET_AUDIT.csv)에 새 고유 ID를 부여하고 원본 SHA-256, 기준기간, 공간단위, 매핑률, 결측률, 라이선스를 기록한다. A/B 게이트를 통과하지 못한 자료는 기관 제공 자료라도 종합점수에 자동 포함하지 않는다.
+자료를 받으면 [DATASET_AUDIT.csv](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/DATASET_AUDIT.csv)에 새 고유 ID를 부여하고 원본 SHA-256, 기준기간, 공간단위, 매핑률, 결측률, 라이선스를 기록한다. A/B 게이트를 통과하지 못한 자료는 기관 제공 자료라도 종합점수에 자동 포함하지 않는다.
 
 ## 단계별 진행
 
