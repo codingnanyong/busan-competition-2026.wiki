@@ -1,6 +1,6 @@
 # Data Catalog
 
-This document manages candidate sources for the Busan Index of Multiple Deprivation (B-IMD). [DATASET_AUDIT.csv](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/DATASET_AUDIT.csv) is the row-level COD-10 register; this page explains the decisions and usage rules.
+This document manages candidate sources for the Busan Index of Multiple Deprivation (B-IMD). [DATASET_AUDIT.csv](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/DATASET_AUDIT.csv) is the row-level COD-10 register; this page explains the decisions and usage rules.
 
 ## COD-10 audit result
 
@@ -11,9 +11,9 @@ This document manages candidate sources for the Busan Index of Multiple Deprivat
   206-dong indicators. The safety domain remains outside the base score because complete
   administrative-dong incident data is unavailable.
 
-The Busan administrative-area page labels its table as 205 units while the district row counts sum to 206. COD-11's single SGIS 2025 response contains 206 codes and 206 matching boundaries, so the project fixes its reference geography at 206 units. See [administrative-dong codes and boundaries](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/en/data/ADMIN_BOUNDARIES.md).
+The Busan administrative-area page labels its table as 205 units while the district row counts sum to 206. COD-11's single SGIS 2025 response contains 206 codes and 206 matching boundaries, so the project fixes its reference geography at 206 units. See [administrative-dong codes and boundaries](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/en/data/ADMIN_BOUNDARIES.md).
 
-The primary analysis year is 2025. Complete 2025 data or a 2025-12-31 snapshot drives the primary score; January-July 2026 data is retained only for validation. If 2025 is unavailable, the nearest earlier complete year is used with its lag recorded. Publication, observation, and retrieval dates remain separate. See the [reference-period policy](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/en/data/REFERENCE_PERIOD_POLICY.md).
+The primary analysis year is 2025. Complete 2025 data or a 2025-12-31 snapshot drives the primary score; January-July 2026 data is retained only for validation. If 2025 is unavailable, the nearest earlier complete year is used with its lag recorded. Publication, observation, and retrieval dates remain separate. See the [reference-period policy](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/en/data/REFERENCE_PERIOD_POLICY.md).
 
 ## Domain decisions
 
@@ -54,7 +54,7 @@ Raw files remain in the Git-ignored `data/raw/audit/` directory. Recheck catalog
 
 ```powershell
 $env:PYTHONPATH = "src"
-python -m busan_imd.data_catalog docs/data/DATASET_AUDIT.csv --raw-dir data/raw/audit
+python -m busan_imd.processing.data_catalog docs/data/DATASET_AUDIT.csv --raw-dir data/raw/audit
 ```
 
 ## Missing-value states
@@ -86,9 +86,9 @@ Secrets belong only in the local `.env`; they must not be pasted into chat or co
 ## Related documents
 
 - [Availability matrix](https://github.com/codingnanyong/busan-competition-2026/wiki/EN-Data-Availability)
-- [Reference-period policy](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/en/data/REFERENCE_PERIOD_POLICY.md)
-- [Raw-data collection and provenance](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/en/data/RAW_DATA_COLLECTION.md)
-- [2025 administrative-dong data standardization](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/en/data/STANDARDIZATION.md)
+- [Reference-period policy](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/en/data/REFERENCE_PERIOD_POLICY.md)
+- [Raw-data collection and provenance](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/en/data/RAW_DATA_COLLECTION.md)
+- [2025 administrative-dong data standardization](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/en/data/STANDARDIZATION.md)
 - [2025 candidate-indicator EDA](https://github.com/codingnanyong/busan-competition-2026/wiki/EN-EDA-2025)
 - [Data request roadmap](https://github.com/codingnanyong/busan-competition-2026/wiki/EN-Data-Request-Roadmap)
 - [Indicator specification](https://github.com/codingnanyong/busan-competition-2026/wiki/EN-Indicator-Spec)

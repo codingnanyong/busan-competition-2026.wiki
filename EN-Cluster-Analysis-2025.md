@@ -19,16 +19,16 @@ docker compose run --rm jupyter python scripts/rebuild_processed.py
 Run only COD-20 with:
 
 ```bash
-docker compose run --rm jupyter python -m busan_imd.cluster_analysis
+docker compose run --rm jupyter python -m busan_imd.analysis.cluster_analysis
 ```
 
 - `data/processed/scores/2025/busan_admin_dong_deprivation_clusters_2025.csv`: exploratory
   assignments and domain excess contributions
 - `data/processed/scores/2025/busan_admin_dong_cluster_metrics_2025.csv`: quality and stability
   metrics for `k=2..6`
-- [`notebooks/02_deprivation_cluster_review.ipynb`](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/notebooks/02_deprivation_cluster_review.ipynb):
+- [`notebooks/02_deprivation_cluster_review.ipynb`](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/notebooks/02_deprivation_cluster_review.ipynb):
   interactive quality-gate, PCA, cluster-profile, and area-assignment views
-- [CLUSTER_ANALYSIS_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/manifests/CLUSTER_ANALYSIS_REPORT_2025.json):
+- [CLUSTER_ANALYSIS_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/manifests/CLUSTER_ANALYSIS_REPORT_2025.json):
   checksums, selection rule, quality gate, and final decision
 
 ## Method

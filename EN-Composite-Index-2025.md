@@ -21,13 +21,13 @@ docker compose run --rm jupyter python scripts/rebuild_processed.py
 To regenerate only the stage after domain scoring:
 
 ```bash
-docker compose run --rm jupyter python -m busan_imd.composite_index
+docker compose run --rm jupyter python -m busan_imd.analysis.composite_index
 ```
 
 The executable contract is
-[COMPOSITE_INDEX_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/COMPOSITE_INDEX_SPEC_2025.csv). Input/output hashes and
+[COMPOSITE_INDEX_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/COMPOSITE_INDEX_SPEC_2025.csv). Input/output hashes and
 summary checks are recorded in
-[COMPOSITE_INDEX_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/manifests/COMPOSITE_INDEX_REPORT_2025.json). The
+[COMPOSITE_INDEX_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/manifests/COMPOSITE_INDEX_REPORT_2025.json). The
 result table is generated at the Git-ignored
 `data/processed/scores/2025/busan_admin_dong_imd_2025.csv`.
 

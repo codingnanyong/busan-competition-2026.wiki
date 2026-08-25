@@ -25,18 +25,18 @@ requires additional local asset data on industry, commerce, tourism, and living 
 
 ## Outputs
 
-- [`busan_imd_one_page_2025.pdf`](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/outputs/infographic/busan_imd_one_page_2025.pdf):
+- [`busan_imd_one_page_2025.pdf`](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/outputs/infographic/busan_imd_one_page_2025.pdf):
   one-page competition PDF draft
-- [`busan_imd_one_page_2025.svg`](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/outputs/infographic/busan_imd_one_page_2025.svg):
+- [`busan_imd_one_page_2025.svg`](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/outputs/infographic/busan_imd_one_page_2025.svg):
   editable vector source
-- [`busan_imd_one_page_2025.png`](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/outputs/infographic/busan_imd_one_page_2025.png):
+- [`busan_imd_one_page_2025.png`](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/outputs/infographic/busan_imd_one_page_2025.png):
   quick-review preview
-- [`busan_admin_dong_action_map_2025.html`](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/outputs/infographic/busan_admin_dong_action_map_2025.html):
+- [`busan_admin_dong_action_map_2025.html`](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/outputs/infographic/busan_admin_dong_action_map_2025.html):
   standalone 206-dong dashboard with a collapsible tree for three major categories, eight child
-  categories, thirteen indicators, and policy examples
-- [`busan_admin_dong_action_profile_2025.csv`](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/outputs/infographic/busan_admin_dong_action_profile_2025.csv):
+  categories, fourteen indicators, and policy examples
+- [`busan_admin_dong_action_profile_2025.csv`](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/outputs/infographic/busan_admin_dong_action_profile_2025.csv):
   six scores, vulnerability order, improvement direction, and relative low-deprivation domain
-- [INFOGRAPHIC_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/manifests/INFOGRAPHIC_REPORT_2025.json):
+- [INFOGRAPHIC_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/manifests/INFOGRAPHIC_REPORT_2025.json):
   input/output checksums, page count, displayed statistics, and artifact status
 
 The PNG is a screen preview; page-count and submission-format checks use the PDF.
@@ -44,6 +44,8 @@ The HTML opens directly in a browser and has no external map or JavaScript-serve
 Selecting a major tree node maps its weighted child-category composite. Selecting a child node
 switches the map to that category's score distribution. Selecting a dong then displays indicators,
 deprivation percentiles, weights, estimation reasons, confidence, and a conditional policy example.
+Each policy card also gives a priority population, implementation sequence, outcome measures, an
+official reference case, and a caution against copying the case without local validation.
 The contract and Myeongji regression check are documented in the
 [2025 category assessment](https://github.com/codingnanyong/busan-competition-2026/wiki/EN-Category-Assessment-2025).
 

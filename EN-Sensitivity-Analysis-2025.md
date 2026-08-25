@@ -9,13 +9,13 @@ priority areas.
 ## Run and outputs
 
 ```bash
-docker compose run --rm jupyter python -m busan_imd.sensitivity_analysis
+docker compose run --rm jupyter python -m busan_imd.analysis.sensitivity_analysis
 ```
 
 The executable contract is
-[SENSITIVITY_SCENARIOS_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/SENSITIVITY_SCENARIOS_2025.csv). Summary metrics and
+[SENSITIVITY_SCENARIOS_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/SENSITIVITY_SCENARIOS_2025.csv). Summary metrics and
 checksums are recorded in
-[SENSITIVITY_ANALYSIS_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/manifests/SENSITIVITY_ANALYSIS_REPORT_2025.json).
+[SENSITIVITY_ANALYSIS_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/manifests/SENSITIVITY_ANALYSIS_REPORT_2025.json).
 Dong-level results are written to the Git-ignored
 `data/processed/scores/2025/busan_admin_dong_sensitivity_2025.csv`.
 

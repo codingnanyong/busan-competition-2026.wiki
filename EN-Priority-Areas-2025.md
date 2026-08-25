@@ -18,12 +18,12 @@ docker compose run --rm jupyter python scripts/rebuild_processed.py
 Run only this stage with:
 
 ```bash
-docker compose run --rm jupyter python -m busan_imd.priority_areas
+docker compose run --rm jupyter python -m busan_imd.analysis.priority_areas
 ```
 
 The stage writes a 21-row priority-area profile, a 21-by-9 long-form indicator contribution
 table, and the tracked
-[PRIORITY_AREA_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/manifests/PRIORITY_AREA_REPORT_2025.json)
+[PRIORITY_AREA_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/manifests/PRIORITY_AREA_REPORT_2025.json)
 containing definitions, checksums, and summary results. Processed CSV outputs remain excluded
 from Git and are regenerated from the restored data bundle.
 

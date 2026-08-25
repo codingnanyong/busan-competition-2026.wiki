@@ -17,12 +17,12 @@ docker compose run --rm jupyter python scripts/rebuild_processed.py
 전체 재생성 없이 EDA만 다시 실행하려면 다음 명령을 사용한다.
 
 ```bash
-docker compose run --rm jupyter python -m busan_imd.eda
+docker compose run --rm jupyter python -m busan_imd.analysis.eda
 ```
 
 대화형 검토는 `notebooks/01_candidate_profile_eda.ipynb`를 사용한다. 코드가 생성하는
 CSV는 `outputs/eda/2025/`에 저장되며 Git에서 제외된다. 입력·출력 체크섬과 핵심 검증값은
-[EDA_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/manifests/EDA_REPORT_2025.json)에 기록한다.
+[EDA_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/manifests/EDA_REPORT_2025.json)에 기록한다.
 
 ## 입력과 범위
 
@@ -58,7 +58,7 @@ IQR 1.5배 규칙으로 48개 수치 컬럼 전체에서 411개의 이상치 플
 | 중학교 수 | 전체 학교 수 | 0.806104 | 거리 또는 서비스권 중심으로 단순화 |
 
 고상관 지표를 함께 넣으면 같은 현상을 중복 가중할 수 있으므로
-[EDA_INDICATOR_DECISIONS_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/EDA_INDICATOR_DECISIONS_2025.csv)의 기본·민감도 구분을
+[EDA_INDICATOR_DECISIONS_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/EDA_INDICATOR_DECISIONS_2025.csv)의 기본·민감도 구분을
 COD-16 입력 계약으로 사용한다.
 
 ## 공간 패턴

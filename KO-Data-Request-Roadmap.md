@@ -29,18 +29,18 @@ COD-10 감사에서 공개자료만으로 직접지표를 만들 수 없거나 �
 |---|---|---|
 | SGIS 2025 행정동 코드·경계 | 확보·검증 완료 | 206개 행정동 기준지리 유지 |
 | HEIS 대기질 | 2025 연간 주 분석·2026년 1~7월 보조자료 확보 | 측정소 좌표·운영이력 확보 후 2025 공간 보간 검증 |
-| 버스정류소·노선수요 | 2025-01-21 SHP 8,522개와 2025 노선별 이용량 333행 확보 | 노선별 실제 운행빈도·도보시간 자료 요청 |
+| 버스정류소·노선수요 | 2025-01-21 SHP 8,522개, 2025 노선 이용량 333행, 현재 노선 290개의 배차·첫·막차 확보 | 2025 기준 정류소·노선별 운행횟수 자료 요청 |
 | 부산 AED | 현재 목록 1,079건만 확보 | 2025-12-31·2026-07-31 보관본 기관 요청 |
 | 주민등록 인구·가구 | 2025-12 기준 206개 동 결합 완료 | 점수 지표의 인구·가구 분모로 사용 |
-| 학교 | 부산 667개교 원본·2025 기준 662개교 확보 | 주소 좌표화 및 접근성 계산 |
+| 학교 | 2025 학교알리미 학생·교원 공시 공유 615개교를 좌표와 결합 | 학령인구·정원·통학시간·교육성과 자료 요청 |
 | 병원·약국 | 현재 641·4,336건 원본, 2025 운영 후보 406·1,731건 | 과거 완전성·좌표 검증 |
 | KOROAD 교통사고 | 2025 구·군 통계 202행·2024 다발지역 48행 | 검증 전용 유지, 행정동 전체 집계 요청 |
 | 소방청 화재 | 2025년 365일·소방서별 3,156행 | 검증 전용 유지, 행정동 전체 화재 집계 요청 |
 | 소득 | 6개 구 부분자료와 16개 구·군 검증자료만 확보 | 2025 동일 정의의 206개 동 자료 요청이 최소모형에 필수 |
 | 고용·교육·건강·안전·주거·생활환경 | 대리지표 확보 또는 가공 중 | 최소모형에 사용하고 직접지표는 품질 향상 시 교체 |
 
-AED의 과거자료 판단 근거는 [부산 AED 과거자료 가용성 검토](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/AED_HISTORY_ASSESSMENT.md),
-복사해 제출할 수 있는 전체 문안은 [기관 데이터 요청 문안](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/DATA_REQUEST_TEMPLATES.md)에
+AED의 과거자료 판단 근거는 [부산 AED 과거자료 가용성 검토](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/AED_HISTORY_ASSESSMENT.md),
+복사해 제출할 수 있는 전체 문안은 [기관 데이터 요청 문안](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/DATA_REQUEST_TEMPLATES.md)에
 기록한다.
 
 ## 우선 요청 데이터
@@ -69,7 +69,7 @@ AED의 과거자료 판단 근거는 [부산 AED 과거자료 가용성 검토](
 
 ## 수용 판정
 
-자료를 받으면 [DATASET_AUDIT.csv](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/DATASET_AUDIT.csv)에 새 고유 ID를 부여하고 원본 SHA-256, 기준기간, 공간단위, 매핑률, 결측률, 라이선스를 기록한다. A/B 게이트를 통과하지 못한 자료는 기관 제공 자료라도 종합점수에 자동 포함하지 않는다.
+자료를 받으면 [DATASET_AUDIT.csv](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/DATASET_AUDIT.csv)에 새 고유 ID를 부여하고 원본 SHA-256, 기준기간, 공간단위, 매핑률, 결측률, 라이선스를 기록한다. A/B 게이트를 통과하지 못한 자료는 기관 제공 자료라도 종합점수에 자동 포함하지 않는다.
 
 ## 단계별 진행
 

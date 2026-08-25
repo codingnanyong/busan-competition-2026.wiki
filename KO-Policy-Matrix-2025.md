@@ -24,16 +24,16 @@ COD-22는 COD-20에서 품질 게이트를 통과한 2개 탐색적 취약유형
 COD-22 단계만 재생성하려면 다음 명령을 실행한다.
 
 ```bash
-docker compose run --rm jupyter python -m busan_imd.policy_matrix
+docker compose run --rm jupyter python -m busan_imd.analysis.policy_matrix
 ```
 
-- [POLICY_ACTION_CATALOG_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/POLICY_ACTION_CATALOG_2025.csv): 정책명,
+- [POLICY_ACTION_CATALOG_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/POLICY_ACTION_CATALOG_2025.csv): 정책명,
   실행 주체 역할, 협력기관, 난이도 근거, 기대효과, 모니터링 지표와 근거 한계
 - `data/processed/scores/2025/busan_admin_dong_policy_matrix_2025.csv`: 유형별 대상지역과
   분석값을 결합한 실행 매트릭스
-- [`notebooks/04_policy_matrix_review.ipynb`](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/notebooks/04_policy_matrix_review.ipynb):
+- [`notebooks/04_policy_matrix_review.ipynb`](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/notebooks/04_policy_matrix_review.ipynb):
   정책·유형별 근거와 대상지역을 확인하는 대화형 시각화
-- [POLICY_MATRIX_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/manifests/POLICY_MATRIX_REPORT_2025.json):
+- [POLICY_MATRIX_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/manifests/POLICY_MATRIX_REPORT_2025.json):
   입력·출력 체크섬, 선택·제외 규칙과 해석 가드레일
 
 Jupyter에서는

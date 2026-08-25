@@ -12,14 +12,14 @@ screening. It does not show that ports or industrial complexes caused the exposu
 Run only COD-21 from the repository root with:
 
 ```bash
-docker compose run --rm jupyter python -m busan_imd.environmental_overlay
+docker compose run --rm jupyter python -m busan_imd.analysis.environmental_overlay
 ```
 
 - `data/processed/scores/2025/busan_admin_dong_environmental_overlay_2025.csv`: original B-IMD,
   particulate-independent social vulnerability, pollutant ranks, and overlap flags
-- [`notebooks/03_environmental_overlay_review.ipynb`](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/notebooks/03_environmental_overlay_review.ipynb):
+- [`notebooks/03_environmental_overlay_review.ipynb`](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/notebooks/03_environmental_overlay_review.ipynb):
   interactive scatter plot, administrative-dong map, and double-burden list
-- [ENVIRONMENTAL_OVERLAY_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/manifests/ENVIRONMENTAL_OVERLAY_REPORT_2025.json):
+- [ENVIRONMENTAL_OVERLAY_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/manifests/ENVIRONMENTAL_OVERLAY_REPORT_2025.json):
   rules, summary statistics, selected areas, checksums, and interpretation limits
 
 With Jupyter running, open

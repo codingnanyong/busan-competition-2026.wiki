@@ -18,16 +18,16 @@ docker compose run --rm jupyter python scripts/rebuild_processed.py
 COD-20 단계만 실행하려면 다음 명령을 사용한다.
 
 ```bash
-docker compose run --rm jupyter python -m busan_imd.cluster_analysis
+docker compose run --rm jupyter python -m busan_imd.analysis.cluster_analysis
 ```
 
 - `data/processed/scores/2025/busan_admin_dong_deprivation_clusters_2025.csv`: 선택된
   군집의 탐색용 행정동 할당과 영역별 초과 기여점수
 - `data/processed/scores/2025/busan_admin_dong_cluster_metrics_2025.csv`: `k=2~6` 후보별
   품질·안정성 지표
-- [`notebooks/02_deprivation_cluster_review.ipynb`](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/notebooks/02_deprivation_cluster_review.ipynb):
+- [`notebooks/02_deprivation_cluster_review.ipynb`](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/notebooks/02_deprivation_cluster_review.ipynb):
   게이트, PCA 산점도, 유형별 영역 프로파일과 행정동 목록을 확인하는 대화형 시각화
-- [CLUSTER_ANALYSIS_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/manifests/CLUSTER_ANALYSIS_REPORT_2025.json):
+- [CLUSTER_ANALYSIS_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/manifests/CLUSTER_ANALYSIS_REPORT_2025.json):
   입력·출력 체크섬, 선택 규칙, 품질 게이트와 최종 결정
 
 ## 방법

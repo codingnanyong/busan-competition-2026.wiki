@@ -9,12 +9,12 @@ COD-18은 기준 종합지수의 순위가 영역 가중치와 영역점수 이�
 ## 실행과 산출물
 
 ```bash
-docker compose run --rm jupyter python -m busan_imd.sensitivity_analysis
+docker compose run --rm jupyter python -m busan_imd.analysis.sensitivity_analysis
 ```
 
 시나리오 계약은
-[SENSITIVITY_SCENARIOS_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/SENSITIVITY_SCENARIOS_2025.csv), 요약과 체크섬은
-[SENSITIVITY_ANALYSIS_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/manifests/SENSITIVITY_ANALYSIS_REPORT_2025.json)에
+[SENSITIVITY_SCENARIOS_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/SENSITIVITY_SCENARIOS_2025.csv), 요약과 체크섬은
+[SENSITIVITY_ANALYSIS_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/manifests/SENSITIVITY_ANALYSIS_REPORT_2025.json)에
 기록한다. 행정동별 결과는 Git에서 제외되는
 `data/processed/scores/2025/busan_admin_dong_sensitivity_2025.csv`에 생성된다.
 

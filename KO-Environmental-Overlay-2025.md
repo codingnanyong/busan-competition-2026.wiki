@@ -13,14 +13,14 @@ COD-21은 2025년 부산 206개 행정동의 미세먼지 독립 사회취약성
 COD-21 단계만 다시 만들려면 저장소 루트에서 다음 명령을 실행한다.
 
 ```bash
-docker compose run --rm jupyter python -m busan_imd.environmental_overlay
+docker compose run --rm jupyter python -m busan_imd.analysis.environmental_overlay
 ```
 
 - `data/processed/scores/2025/busan_admin_dong_environmental_overlay_2025.csv`: 206개 동의
   원 B-IMD, 미세먼지 독립 사회취약성, PM 노출 백분위·순위, 이중부담 판정
-- [`notebooks/03_environmental_overlay_review.ipynb`](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/notebooks/03_environmental_overlay_review.ipynb):
+- [`notebooks/03_environmental_overlay_review.ipynb`](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/notebooks/03_environmental_overlay_review.ipynb):
   산점도, 행정동 지도, 이중부담 목록을 확인하는 대화형 시각화
-- [ENVIRONMENTAL_OVERLAY_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/bd9239da29a9db39781f238b56d98b92585fa9fc/docs/data/manifests/ENVIRONMENTAL_OVERLAY_REPORT_2025.json):
+- [ENVIRONMENTAL_OVERLAY_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/manifests/ENVIRONMENTAL_OVERLAY_REPORT_2025.json):
   계산 규칙, 요약 통계, 대상 목록, 입력·출력 체크섬과 해석 한계
 
 Jupyter가 켜져 있다면 `http://localhost:8888/lab/tree/notebooks/03_environmental_overlay_review.ipynb`
