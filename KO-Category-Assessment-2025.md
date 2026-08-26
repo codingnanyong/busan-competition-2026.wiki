@@ -65,14 +65,17 @@
   `log(1+교통카드 이용건수)`를 합산하며, 현재 노선망을 사용한 혼합시점 보조지표다.
 - 현재 서비스 기회: 평시 배차와 첫·막차가 모두 유효한 현재 BIMS 258개 노선의
   운행시간을 배차간격으로 나누고 행정동을 지나는 고유 노선별 값을 합산한다.
+  배차 필드가 모두 없는 동은 0이 아니라 결측으로 남기고, 관측된 동만 백분위로
+  비교한다. 결측 동의 해당 20% 가중치는 카테고리 합산에서 제외하며 정책 게이트도
+  열지 않는다.
 
 학교 수·교원 수·공간거리·노후주택 하한·선정 교통사고 다발지점처럼 결측 대체 추정을
 쓰지 않은 지표에는 추정 안내를 표시하지 않는다. 다만 공간 대리값·하한값·부분관측이라는
 원자료 한계와 자료 신뢰도는 계속 표시한다.
 
 상세 가중치와 근거는
-[CATEGORY_ASSESSMENT_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/tables/CATEGORY_ASSESSMENT_SPEC_2025.csv), 정책 예시는
-[CATEGORY_POLICY_CATALOG_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/tables/CATEGORY_POLICY_CATALOG_2025.csv)에 고정한다.
+[CATEGORY_ASSESSMENT_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/tables/CATEGORY_ASSESSMENT_SPEC_2025.csv), 정책 예시는
+[CATEGORY_POLICY_CATALOG_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/tables/CATEGORY_POLICY_CATALOG_2025.csv)에 고정한다.
 
 ## 정책 방향을 읽는 방법
 

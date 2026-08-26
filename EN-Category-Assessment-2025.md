@@ -16,8 +16,8 @@ usable, but their evidence type, row-level confidence, and policy limitation are
 - Keep the baseline B-IMD rank for comparison only; do not combine it with improved scores.
 
 The versioned indicator contract is
-[CATEGORY_ASSESSMENT_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/tables/CATEGORY_ASSESSMENT_SPEC_2025.csv), and conditional
-examples are in [CATEGORY_POLICY_CATALOG_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/tables/CATEGORY_POLICY_CATALOG_2025.csv).
+[CATEGORY_ASSESSMENT_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/tables/CATEGORY_ASSESSMENT_SPEC_2025.csv), and conditional
+examples are in [CATEGORY_POLICY_CATALOG_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/tables/CATEGORY_POLICY_CATALOG_2025.csv).
 
 ## Three-level structure
 
@@ -49,6 +49,9 @@ Transit access combines the stabilized stop-supply rate at 0.60, a demand-weight
 proxy at 0.20, and a current scheduled-service opportunity proxy at 0.20. Route reach joins 278
 of 333 routes with 2025 annual card-trip totals to current BIMS topology. Service opportunity
 sums operating-span minutes divided by normal headway for the 258 routes with usable fields.
+Dongs whose serving routes all lack usable BIMS schedule fields stay missing rather than
+scoring as zero supply. Rankings use observed schedules only, the 20% weight is omitted from
+the category sum, and the policy gate stays closed for that indicator.
 These remain mixed-date proxies, not observed 2025 departures, travel time, or crowding. Route
 multi-leg and youth/child composition and matched 2023 stop time-band demand remain unscored
 validation context.

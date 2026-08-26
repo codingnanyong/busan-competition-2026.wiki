@@ -25,21 +25,21 @@ requires additional local asset data on industry, commerce, tourism, and living 
 
 ## Outputs
 
-- [`busan_imd_one_page_2025.pdf`](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/outputs/infographic/2025/static/busan_imd_one_page_2025.pdf):
+- [`busan_imd_one_page_2025.pdf`](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/outputs/infographic/2025/static/busan_imd_one_page_2025.pdf):
   one-page competition PDF draft
-- [`busan_imd_one_page_2025.svg`](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/outputs/infographic/2025/static/busan_imd_one_page_2025.svg):
+- [`busan_imd_one_page_2025.svg`](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/outputs/infographic/2025/static/busan_imd_one_page_2025.svg):
   editable vector source
-- [`busan_imd_one_page_2025.png`](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/outputs/infographic/2025/static/busan_imd_one_page_2025.png):
+- [`busan_imd_one_page_2025.png`](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/outputs/infographic/2025/static/busan_imd_one_page_2025.png):
   quick-review preview
-- [`busan_admin_dong_action_map_2025.html`](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/outputs/infographic/2025/interactive/busan_admin_dong_action_map_2025.html):
+- [`busan_admin_dong_action_map_2025.html`](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/outputs/infographic/2025/interactive/busan_admin_dong_action_map_2025.html):
   standalone 206-dong dashboard with a collapsible tree for four major categories, ten child
   categories, nineteen indicators, and policy examples. Sibling `css/` (layout, overlays,
   evidence, policy) and `js/` (data, map, evidence, policy, boot) files load by relative
   path; the page opens in a browser with no JavaScript server. Edit `html/`, `css/`, and
   `js/` in this output folder. Only `js/data.js` is regenerated.
-- [`busan_admin_dong_action_profile_2025.csv`](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/outputs/infographic/2025/tables/busan_admin_dong_action_profile_2025.csv):
+- [`busan_admin_dong_action_profile_2025.csv`](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/outputs/infographic/2025/tables/busan_admin_dong_action_profile_2025.csv):
   six scores, vulnerability order, improvement direction, and relative low-deprivation domain
-- [INFOGRAPHIC_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/manifests/INFOGRAPHIC_REPORT_2025.json):
+- [INFOGRAPHIC_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/manifests/INFOGRAPHIC_REPORT_2025.json):
   input/output checksums, page count, displayed statistics, and artifact status
 
 The PNG is a screen preview; page-count and submission-format checks use the PDF.

@@ -13,8 +13,8 @@ docker compose run --rm jupyter python -m busan_imd.analysis.sensitivity_analysi
 ```
 
 시나리오 계약은
-[SENSITIVITY_SCENARIOS_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/tables/SENSITIVITY_SCENARIOS_2025.csv), 요약과 체크섬은
-[SENSITIVITY_ANALYSIS_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/manifests/SENSITIVITY_ANALYSIS_REPORT_2025.json)에
+[SENSITIVITY_SCENARIOS_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/tables/SENSITIVITY_SCENARIOS_2025.csv), 요약과 체크섬은
+[SENSITIVITY_ANALYSIS_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/manifests/SENSITIVITY_ANALYSIS_REPORT_2025.json)에
 기록한다. 행정동별 결과는 Git에서 제외되는
 `data/processed/scores/2025/busan_admin_dong_sensitivity_2025.csv`에 생성된다.
 

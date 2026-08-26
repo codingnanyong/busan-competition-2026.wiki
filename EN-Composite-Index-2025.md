@@ -25,9 +25,9 @@ docker compose run --rm jupyter python -m busan_imd.analysis.composite_index
 ```
 
 The executable contract is
-[COMPOSITE_INDEX_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/tables/COMPOSITE_INDEX_SPEC_2025.csv). Input/output hashes and
+[COMPOSITE_INDEX_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/tables/COMPOSITE_INDEX_SPEC_2025.csv). Input/output hashes and
 summary checks are recorded in
-[COMPOSITE_INDEX_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/manifests/COMPOSITE_INDEX_REPORT_2025.json). The
+[COMPOSITE_INDEX_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/manifests/COMPOSITE_INDEX_REPORT_2025.json). The
 result table is generated at the Git-ignored
 `data/processed/scores/2025/busan_admin_dong_imd_2025.csv`.
 

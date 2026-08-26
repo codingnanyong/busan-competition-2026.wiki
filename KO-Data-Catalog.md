@@ -1,6 +1,6 @@
 # 데이터 카탈로그
 
-이 문서는 부산형 다중박탈지수(B-IMD)의 데이터 후보를 관리한다. COD-10 감사 결과의 행 단위 원장은 [DATASET_AUDIT.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/tables/DATASET_AUDIT.csv)이며, 이 문서는 판단 근거와 사용 규칙을 설명한다.
+이 문서는 부산형 다중박탈지수(B-IMD)의 데이터 후보를 관리한다. COD-10 감사 결과의 행 단위 원장은 [DATASET_AUDIT.csv](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/tables/DATASET_AUDIT.csv)이며, 이 문서는 판단 근거와 사용 규칙을 설명한다.
 
 ## COD-10 감사 결과
 
@@ -10,9 +10,9 @@
 - 결론: 소득 추정 대리를 포함한 6개 영역은 부산 206개 동 잠정 대리지표를 구성했다.
   안전 영역은 행정동 직접 사건자료가 없어 기본 점수를 계속 보류한다.
 
-부산시 행정 읍·면·동 페이지는 표 제목에 205라고 쓰면서 구·군별 행 수의 합은 206이다. COD-11의 SGIS 2025년 동일 응답에서 행정동 코드와 경계가 각각 206개로 일치했으므로 프로젝트 기준지리는 206개로 확정한다. 세부 내용은 [행정동 기준코드와 경계](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/ADMIN_BOUNDARIES.md)를 따른다.
+부산시 행정 읍·면·동 페이지는 표 제목에 205라고 쓰면서 구·군별 행 수의 합은 206이다. COD-11의 SGIS 2025년 동일 응답에서 행정동 코드와 경계가 각각 206개로 일치했으므로 프로젝트 기준지리는 206개로 확정한다. 세부 내용은 [행정동 기준코드와 경계](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/ADMIN_BOUNDARIES.md)를 따른다.
 
-주 분석 기준연도는 2025년이다. 2025년 완결자료 또는 2025-12-31 스냅샷을 우선하며, 2026년 1~7월 자료는 보조 검증에만 사용한다. 2025년 자료가 없으면 가장 가까운 이전 완결연도를 사용하고 시차를 기록한다. 게시일·관측기간·수집일은 분리한다. 세부 선택 규칙은 [데이터 기준기간 정책](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/REFERENCE_PERIOD_POLICY.md)을 따른다.
+주 분석 기준연도는 2025년이다. 2025년 완결자료 또는 2025-12-31 스냅샷을 우선하며, 2026년 1~7월 자료는 보조 검증에만 사용한다. 2025년 자료가 없으면 가장 가까운 이전 완결연도를 사용하고 시차를 기록한다. 게시일·관측기간·수집일은 분리한다. 세부 선택 규칙은 [데이터 기준기간 정책](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/REFERENCE_PERIOD_POLICY.md)을 따른다.
 
 ## 영역별 판정
 
@@ -91,13 +91,13 @@ python -m busan_imd.processing.data_catalog docs/data/tables/DATASET_AUDIT.csv -
 ## 관련 문서
 
 - [데이터 가용성 매트릭스](https://github.com/codingnanyong/busan-competition-2026/wiki/KO-Data-Availability)
-- [데이터 기준기간 정책](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/REFERENCE_PERIOD_POLICY.md)
-- [원본 데이터 수집과 출처 기록](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/RAW_DATA_COLLECTION.md)
-- [2025 행정동 데이터 표준화와 검증](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/STANDARDIZATION.md)
+- [데이터 기준기간 정책](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/REFERENCE_PERIOD_POLICY.md)
+- [원본 데이터 수집과 출처 기록](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/RAW_DATA_COLLECTION.md)
+- [2025 행정동 데이터 표준화와 검증](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/STANDARDIZATION.md)
 - [2025 후보지표 탐색 분석](https://github.com/codingnanyong/busan-competition-2026/wiki/KO-EDA-2025)
 - [필요 데이터 요청 로드맵](https://github.com/codingnanyong/busan-competition-2026/wiki/KO-Data-Request-Roadmap)
-- [기관 데이터 요청 문안](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/DATA_REQUEST_TEMPLATES.md)
-- [부산 AED 과거자료 가용성 검토](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/AED_HISTORY_ASSESSMENT.md)
-- [공개자료 접근 및 수집 현황](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/DATA_ACCESS_REQUIREMENTS.md)
+- [기관 데이터 요청 문안](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/DATA_REQUEST_TEMPLATES.md)
+- [부산 AED 과거자료 가용성 검토](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/AED_HISTORY_ASSESSMENT.md)
+- [공개자료 접근 및 수집 현황](https://github.com/codingnanyong/busan-competition-2026/blob/0b969f693f53b5b3de43f6aed70385149a59e482/docs/data/DATA_ACCESS_REQUIREMENTS.md)
 - [지표 명세](https://github.com/codingnanyong/busan-competition-2026/wiki/KO-Indicator-Spec)
 - [한계 및 해석 원칙](https://github.com/codingnanyong/busan-competition-2026/wiki/KO-Limitations)
