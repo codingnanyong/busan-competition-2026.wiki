@@ -73,7 +73,7 @@ feat/<linear-id>-<slug>
 - Secret `SLACK_WEBHOOK_URL`: 알림을 받을 Slack 대화에 연결된 Incoming Webhook URL
 - Variable `COMPLETION_NOTIFICATIONS_ENABLED`: 두 Secret을 등록하고 시험한 뒤 `true`로 설정
 
-자격정보는 `.env`, PR 본문, 이슈 또는 로그에 기록하지 않습니다. 상세 설정과 검증 절차는 [연동 운영 가이드](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/INTEGRATIONS.md)를 따릅니다.
+자격정보는 `.env`, PR 본문, 이슈 또는 로그에 기록하지 않습니다. 상세 설정과 검증 절차는 [연동 운영 가이드](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/INTEGRATIONS.md)를 따릅니다.
 
 ## 권장 브랜치 보호 설정
 

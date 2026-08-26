@@ -22,9 +22,9 @@ To regenerate only this stage:
 docker compose run --rm jupyter python -m busan_imd.analysis.domain_scores
 ```
 
-The executable contract is [DOMAIN_SCORE_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/DOMAIN_SCORE_SPEC_2025.csv).
+The executable contract is [DOMAIN_SCORE_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/tables/DOMAIN_SCORE_SPEC_2025.csv).
 Input and output hashes and summary checks are recorded in
-[DOMAIN_SCORE_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/manifests/DOMAIN_SCORE_REPORT_2025.json). Generated CSV
+[DOMAIN_SCORE_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/manifests/DOMAIN_SCORE_REPORT_2025.json). Generated CSV
 files are written to the Git-ignored `data/processed/scores/2025/` directory.
 
 ## Normalization

@@ -22,22 +22,23 @@ docker compose run --rm jupyter python -m busan_imd.analysis.eda
 
 Use `notebooks/01_candidate_profile_eda.ipynb` for interactive review. Generated CSV files are
 written to the Git-ignored `outputs/eda/2025/` directory. Input and output hashes and core checks
-are recorded in [EDA_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/manifests/EDA_REPORT_2025.json).
+are recorded in [EDA_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/manifests/EDA_REPORT_2025.json).
 
 ## Scope and completeness
 
 - Canonical geography: 206 SGIS 2025 Busan administrative dongs in `EPSG:5179`
-- Candidate profile: 206 rows and 63 columns
-- Numeric EDA columns: 48
-- Numeric provisional-scoring columns: 36
+- Candidate profile: 206 rows and 100 columns
+- Numeric EDA columns: 85
+- Numeric provisional-scoring columns: 37
 - Queen-contiguity links: 532
 
-Numeric columns have no missing values. The separate elderly-living-alone reference-date field is
-missing for 20 dongs, so that source remains validation-only.
+Provisional scoring columns have no missing values. Some mixed-date transit validation columns
+are incomplete, and the elderly-living-alone reference-date field is missing for 20 dongs, so
+those sources remain validation-only.
 
 ## Distribution and outlier findings
 
-The 1.5-IQR rule produces 411 indicator-row flags across 48 numeric columns. This does not mean
+The 1.5-IQR rule produces 761 indicator-row flags across 85 numeric columns. This does not mean
 that 411 rows are erroneous. Genuine central-city, peripheral, and island differences may create
 extreme values, so the pipeline does not automatically delete or winsorize them.
 
@@ -47,11 +48,12 @@ zeroes and will be compared with distance and service-area measures in COD-16.
 
 ## Correlation findings
 
-Five pairs have an absolute Pearson correlation of at least 0.8. The strongest are inferred
-beneficiary households versus recipients (`0.982297`), clinic versus pharmacy rates (`0.908014`),
-and establishments versus workplace workers (`0.879209`). Highly correlated measures must not
-duplicate the same concept in the base score. The COD-16 handoff is recorded in
-[EDA_INDICATOR_DECISIONS_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/EDA_INDICATOR_DECISIONS_2025.csv).
+Seven pairs have an absolute Pearson correlation of at least 0.8. The strongest original
+scoring pairs remain inferred beneficiary households versus recipients (`0.982297`), clinic
+versus pharmacy rates (`0.908014`), and establishments versus workplace workers (`0.879209`).
+Highly correlated measures must not duplicate the same concept in the base score. The COD-16
+handoff is recorded in
+[EDA_INDICATOR_DECISIONS_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/tables/EDA_INDICATOR_DECISIONS_2025.csv).
 
 ## Spatial findings
 

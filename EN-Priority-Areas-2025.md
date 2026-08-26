@@ -23,7 +23,7 @@ docker compose run --rm jupyter python -m busan_imd.analysis.priority_areas
 
 The stage writes a 21-row priority-area profile, a 21-by-9 long-form indicator contribution
 table, and the tracked
-[PRIORITY_AREA_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/2e3087eb426ac4a80904c92372ed2ddefc9e3adf/docs/data/manifests/PRIORITY_AREA_REPORT_2025.json)
+[PRIORITY_AREA_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/6d7e9cfe0052d900633c5113c14677f2a117668c/docs/data/manifests/PRIORITY_AREA_REPORT_2025.json)
 containing definitions, checksums, and summary results. Processed CSV outputs remain excluded
 from Git and are regenerated from the restored data bundle.
 
