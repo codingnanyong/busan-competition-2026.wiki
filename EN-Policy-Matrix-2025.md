@@ -28,14 +28,14 @@ Run only COD-22 with:
 docker compose run --rm jupyter python -m busan_imd.analysis.policy_matrix
 ```
 
-- [POLICY_ACTION_CATALOG_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/cb9422dd5bd17bac5128b4c4cf8b146ae2b66f2a/docs/data/tables/POLICY_ACTION_CATALOG_2025.csv): action names,
+- [POLICY_ACTION_CATALOG_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/docs/data/tables/POLICY_ACTION_CATALOG_2025.csv): action names,
   implementation roles, partners, difficulty rationale, expected effects, monitoring, and
   evidence limits
 - `data/processed/scores/2025/busan_admin_dong_policy_matrix_2025.csv`: executable matrix
   linking types, target dongs, and analysis values
-- [`notebooks/04_policy_matrix_review.ipynb`](https://github.com/codingnanyong/busan-competition-2026/blob/cb9422dd5bd17bac5128b4c4cf8b146ae2b66f2a/notebooks/04_policy_matrix_review.ipynb):
+- [`notebooks/04_policy_matrix_review.ipynb`](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/notebooks/04_policy_matrix_review.ipynb):
   interactive evidence and target views
-- [POLICY_MATRIX_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/cb9422dd5bd17bac5128b4c4cf8b146ae2b66f2a/docs/data/manifests/POLICY_MATRIX_REPORT_2025.json):
+- [POLICY_MATRIX_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/docs/data/manifests/POLICY_MATRIX_REPORT_2025.json):
   checksums, selection and exclusion rules, and interpretation guardrails
 
 In Jupyter, open `http://localhost:8888/lab/tree/notebooks/04_policy_matrix_review.ipynb`

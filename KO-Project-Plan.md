@@ -27,7 +27,7 @@
 
 ### M1 — 요구사항 및 데이터 설계
 
-- [공모전 공고·제출 서식·제출 요구사항 확정](https://github.com/codingnanyong/busan-competition-2026/blob/cb9422dd5bd17bac5128b4c4cf8b146ae2b66f2a/docs/kor/COMPETITION_REQUIREMENTS.md)
+- [공모전 공고·제출 서식·제출 요구사항 확정](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/docs/kor/COMPETITION_REQUIREMENTS.md)
 - 부산형 IMD 영역·지표·가중치 초안 작성
 - 영역별 행정동 데이터 가용성 조사와 대체 규칙 수립
 - 데이터 카탈로그, 가용성 매트릭스, 기관 데이터 요청 로드맵 작성
@@ -57,11 +57,11 @@
 
 ### M5~M7 — 제출·릴리스·발표
 
-- 분석보고서와 근거 문서 작성
-- 1페이지 시각화 PDF 완성
-- 제출 데이터·코드·README 재현성 검증
-- v1.0.0 릴리스 및 최종 제출
-- 발표자료·데모·질의응답 준비
+- 분석보고서와 근거 문서 작성 (2026-08-31 공모전 접수 완료)
+- 1페이지 시각화 PDF 완성 (접수 ZIP에 포함)
+- 제출 데이터·코드·README 재현성 검증 (COD-25)
+- v1.0.0 릴리스 및 Wiki (COD-26)
+- 발표자료·데모·질의응답 준비 (COD-27, 서류평가 이후)
 
 ## 주요 리스크
 
