@@ -12,24 +12,25 @@ HWPX는 Hangul에서 서식 원본에 본문을 옮겨 작성한다. 이 단계�
 HWPX·공식 PDF·1페이지 시각화·파생표·브라우저 대시보드를 담는다. 접수번호는 비운다.
 동의서는 ZIP 밖 PDF로 따로 올린다. 재현성·페이지 수·라이선스 제외 검수는
 [2025 제출 재현성 검증](https://github.com/codingnanyong/busan-competition-2026/wiki/KO-Reproducibility-QA-2025)에 기록한다. COD-26은
-v1.0.0 태그와 Release·Wiki를 맡는다.
+v1.0.0 태그와 Release·Wiki를 맡는다. 발표 대본·데모·질의응답은 git에 올리지 않고
+`outputs/presentation/2025/`와 Drive `output/presentation/2025/`에 둔다.
 
 ## 패키지
 
 | 파일 | 역할 |
 |---|---|
-| [`01_data-visualization.pdf`](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/outputs/submission/2025/01_data-visualization.pdf) | COD-23 1페이지 PDF 복사본. 정확히 1장 |
-| [`02_analysis-report.pdf`](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/outputs/submission/2025/02_analysis-report.pdf) | 파이프라인 초안 PDF. 접수용이 아님 |
+| [`01_data-visualization.pdf`](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/outputs/submission/2025/01_data-visualization.pdf) | COD-23 1페이지 PDF 복사본. 정확히 1장 |
+| [`02_analysis-report.pdf`](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/outputs/submission/2025/02_analysis-report.pdf) | 파이프라인 초안 PDF. 접수용이 아님 |
 | `02_analysis-report-official.pdf` | Hangul에서보낸 공식 보고서 PDF. Git에 올리지 않음 |
 | `02_analysis-report.hwpx` | Hangul 작성본. Git 초안에는 두지 않음 |
-| [`02_analysis-report.md`](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/outputs/submission/2025/02_analysis-report.md) | 서식에 붙여 넣었던 국문 본문 |
-| [`03_data/source-catalog.csv`](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/outputs/submission/2025/03_data/source-catalog.csv) | 감사 42개 자료의 출처·기준일·라이선스·채택. XLSX는 파이프라인이 로컬에서 다시 만든다 |
+| [`02_analysis-report.md`](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/outputs/submission/2025/02_analysis-report.md) | 서식에 붙여 넣었던 국문 본문 |
+| [`03_data/source-catalog.csv`](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/outputs/submission/2025/03_data/source-catalog.csv) | 감사 42개 자료의 출처·기준일·라이선스·채택. XLSX는 파이프라인이 로컬에서 다시 만든다 |
 | `03_data/README.txt` | 원천을 ZIP에 넣지 않는 이유와 재수집 안내 |
 | `04_interactive/` | 접수용 ZIP에만 복사. `outputs/infographic/2025/interactive/`와 같다 |
-| [`03_data/data-dictionary.csv`](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/outputs/submission/2025/03_data/data-dictionary.csv) | 분석 컬럼 사전 |
+| [`03_data/data-dictionary.csv`](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/outputs/submission/2025/03_data/data-dictionary.csv) | 분석 컬럼 사전 |
 | `03_data/*.csv` | 동별 프로필·카테고리 평가 파생 표 |
-| [`README.md`](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/outputs/submission/2025/README.md) | Hangul 붙여넣기 안내 |
-| [SUBMISSION_DRAFT_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/docs/data/manifests/SUBMISSION_DRAFT_REPORT_2025.json) | 페이지 수·체크섬·HWPX 상태 |
+| [`README.md`](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/outputs/submission/2025/README.md) | Hangul 붙여넣기 안내 |
+| [SUBMISSION_DRAFT_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/docs/data/manifests/SUBMISSION_DRAFT_REPORT_2025.json) | 페이지 수·체크섬·HWPX 상태 |
 
 `data/raw`와 재배포가 금지된 원천, 개인 식별자는 넣지 않는다. 1페이지 시각화의 설계는
 [2025 1페이지 인포그래픽](https://github.com/codingnanyong/busan-competition-2026/wiki/KO-Infographic-2025)을 따른다. 브라우저 대시보드는 같은
@@ -64,7 +65,7 @@ docker compose run --rm jupyter python scripts/rebuild_processed.py
 
 ## HWPX 작성
 
-1. [`docs/templates/2026-big-data-competition-submission-template.hwpx`](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/docs/templates/2026-big-data-competition-submission-template.hwpx)
+1. [`docs/templates/2026-big-data-competition-submission-template.hwpx`](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/docs/templates/2026-big-data-competition-submission-template.hwpx)
    를 작업 복사본으로 만든다. 저장소의 서식 원본은 수정하지 않는다.
 2. Hangul에서 연 뒤 `02_analysis-report.md` 본문을 대응 목차로 옮긴다.
 3. 표지 항목을 채우되 접수번호는 비운다.

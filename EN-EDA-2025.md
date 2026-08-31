@@ -22,7 +22,7 @@ docker compose run --rm jupyter python -m busan_imd.analysis.eda
 
 Use `notebooks/01_candidate_profile_eda.ipynb` for interactive review. Generated CSV files are
 written to the Git-ignored `outputs/eda/2025/` directory. Input and output hashes and core checks
-are recorded in [EDA_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/docs/data/manifests/EDA_REPORT_2025.json).
+are recorded in [EDA_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/docs/data/manifests/EDA_REPORT_2025.json).
 
 ## Scope and completeness
 
@@ -53,7 +53,7 @@ scoring pairs remain inferred beneficiary households versus recipients (`0.98229
 versus pharmacy rates (`0.908014`), and establishments versus workplace workers (`0.879209`).
 Highly correlated measures must not duplicate the same concept in the base score. The COD-16
 handoff is recorded in
-[EDA_INDICATOR_DECISIONS_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/docs/data/tables/EDA_INDICATOR_DECISIONS_2025.csv).
+[EDA_INDICATOR_DECISIONS_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/docs/data/tables/EDA_INDICATOR_DECISIONS_2025.csv).
 
 ## Spatial findings
 

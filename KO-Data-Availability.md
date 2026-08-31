@@ -26,7 +26,7 @@
 | 생활환경 | 사상구 침수흔적 | 검증 | C | 제외 | 일부 구역 9건뿐이며 침수흔적도 추가 신청·수집을 진행하지 않기로 결정 |
 
 영역별로 원본 확보, 206개 동 결합, 점수 후보, 추가 수집 필요성을 구분한 현재 기준은
-[2025 부산형 IMD 영역별 데이터 매핑](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/docs/kor/data/IMD_CATEGORY_MAPPING.md)을 따른다.
+[2025 부산형 IMD 영역별 데이터 매핑](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/docs/kor/data/IMD_CATEGORY_MAPPING.md)을 따른다.
 
 ## 포함 게이트
 
@@ -47,6 +47,6 @@
 
 ## 기준연도와 데이터 컷오프
 
-SGIS 2025년 부산 행정동 206개를 기준지리로 고정하고 주 지수는 2025년 완결자료로 구성한다. 2026년 1~7월 자료는 보조 검증에만 사용한다. 2025년 자료가 없으면 가장 가까운 과거 완결기간을 사용하되 시차를 공개한다. 세부 규칙은 [데이터 기준기간 정책](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/docs/kor/data/REFERENCE_PERIOD_POLICY.md), 공간 검증은 [행정동 기준코드와 경계](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/docs/kor/data/ADMIN_BOUNDARIES.md)에 기록한다.
+SGIS 2025년 부산 행정동 206개를 기준지리로 고정하고 주 지수는 2025년 완결자료로 구성한다. 2026년 1~7월 자료는 보조 검증에만 사용한다. 2025년 자료가 없으면 가장 가까운 과거 완결기간을 사용하되 시차를 공개한다. 세부 규칙은 [데이터 기준기간 정책](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/docs/kor/data/REFERENCE_PERIOD_POLICY.md), 공간 검증은 [행정동 기준코드와 경계](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/docs/kor/data/ADMIN_BOUNDARIES.md)에 기록한다.
 
-전체 행 단위 근거는 [DATASET_AUDIT.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/docs/data/tables/DATASET_AUDIT.csv)에 있다.
+전체 행 단위 근거는 [DATASET_AUDIT.csv](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/docs/data/tables/DATASET_AUDIT.csv)에 있다.

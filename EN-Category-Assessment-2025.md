@@ -16,8 +16,8 @@ usable, but their evidence type, row-level confidence, and policy limitation are
 - Keep the baseline B-IMD rank for comparison only; do not combine it with improved scores.
 
 The versioned indicator contract is
-[CATEGORY_ASSESSMENT_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/docs/data/tables/CATEGORY_ASSESSMENT_SPEC_2025.csv), and conditional
-examples are in [CATEGORY_POLICY_CATALOG_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/docs/data/tables/CATEGORY_POLICY_CATALOG_2025.csv).
+[CATEGORY_ASSESSMENT_SPEC_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/docs/data/tables/CATEGORY_ASSESSMENT_SPEC_2025.csv), and conditional
+examples are in [CATEGORY_POLICY_CATALOG_2025.csv](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/docs/data/tables/CATEGORY_POLICY_CATALOG_2025.csv).
 
 ## Three-level structure
 

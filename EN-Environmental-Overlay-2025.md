@@ -17,9 +17,9 @@ docker compose run --rm jupyter python -m busan_imd.analysis.environmental_overl
 
 - `data/processed/scores/2025/busan_admin_dong_environmental_overlay_2025.csv`: original B-IMD,
   particulate-independent social vulnerability, pollutant ranks, and overlap flags
-- [`notebooks/03_environmental_overlay_review.ipynb`](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/notebooks/03_environmental_overlay_review.ipynb):
+- [`notebooks/03_environmental_overlay_review.ipynb`](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/notebooks/03_environmental_overlay_review.ipynb):
   interactive scatter plot, administrative-dong map, and double-burden list
-- [ENVIRONMENTAL_OVERLAY_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/docs/data/manifests/ENVIRONMENTAL_OVERLAY_REPORT_2025.json):
+- [ENVIRONMENTAL_OVERLAY_REPORT_2025.json](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/docs/data/manifests/ENVIRONMENTAL_OVERLAY_REPORT_2025.json):
   rules, summary statistics, selected areas, checksums, and interpretation limits
 
 With Jupyter running, open

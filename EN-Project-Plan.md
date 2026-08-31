@@ -27,7 +27,7 @@ Measure living-condition deprivation across Busan's administrative dongs in the 
 
 ### M1 — Requirements and data design
 
-- [Confirm the competition notice, submission template, and submission requirements](https://github.com/codingnanyong/busan-competition-2026/blob/6ec5d752da267e845340ba976110744c58e65399/docs/eng/COMPETITION_REQUIREMENTS.md)
+- [Confirm the competition notice, submission template, and submission requirements](https://github.com/codingnanyong/busan-competition-2026/blob/f90d7883a92a41d0668d42badcbe5ca7856e5669/docs/eng/COMPETITION_REQUIREMENTS.md)
 - Draft Busan IMD domains, indicators, and weights
 - Audit administrative-dong data availability and define fallback rules
 - Produce the data catalog, availability matrix, and institutional data-request roadmap
@@ -61,7 +61,7 @@ Measure living-condition deprivation across Busan's administrative dongs in the 
 - Complete the one-page visualization PDF (included in the filed ZIP)
 - Verify reproducibility of submission data, code, and README (COD-25)
 - Publish v1.0.0 and Wiki (COD-26)
-- Prepare slides, demo, and Q&A (COD-27, after document screening)
+- Slide script, dashboard demo, and Q&A (COD-27). Keep off git in `outputs/presentation/2025/` and Drive `output/presentation/2025/`.
 
 ## Key risks
 
